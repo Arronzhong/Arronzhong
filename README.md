@@ -1,6 +1,6 @@
 # Hi there 👋
 
-I'm a **Full-Stack Engineer, AI Agent Developer, and Indie Maker** focused on building **general-purpose AI agents and intelligent automation systems**.
+I'm a **Full-Stack Engineer, AI Agent Developer, and Independent Maker** focused on building **general-purpose AI agents and intelligent automation systems**.
 
 I enjoy designing systems where **AI can reason, act, and automate real-world workflows**.
 
@@ -32,7 +32,7 @@ Systems for automated content generation and knowledge extraction.
 
 - 💻 Full-stack developer
 - 🤖 AI agent builder
-- 🧩 Indie developer
+- 🧩 Independent developer
 - 🚀 Interested in **AGI, autonomous agents, and AI automation**
 
 ---
